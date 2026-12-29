@@ -34,6 +34,7 @@
         "k_mult": 4,
         "c_value": 525,
         "color": "#a7e7b1",
+        "season_start": "2026-03-26",
         "groups": [
             ["AL", {"division": "AL"}],
             ["NL", {"division": "NL"}],
