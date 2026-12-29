@@ -1,8 +1,8 @@
 from datetime import datetime
 import requests
 
-from web.config import get_league_config, get_season
-from web.cache import get_cache_entry
+from config import get_league_config, get_season
+from cache import get_cache_entry
 
 
 def fetch_ratings(sport, league=None, season=None):

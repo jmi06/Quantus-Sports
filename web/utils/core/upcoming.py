@@ -1,8 +1,8 @@
 from datetime import date, datetime, timedelta
 import requests
 
-from web.cache import get_cache_entry
-from web.config import CORE_CONFIG, get_league_config
+from cache import get_cache_entry
+from config import CORE_CONFIG, get_league_config
 
 
 def fetch_upcoming(sport, league=None, days=3):

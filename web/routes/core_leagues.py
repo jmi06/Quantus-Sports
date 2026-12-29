@@ -3,10 +3,10 @@ import pytz
 from datetime import datetime
 from flask import Flask, render_template, request, jsonify, Blueprint, abort
 
-from web.config import CORE_CONFIG, get_league_config, get_season
-from web.utils.core.ratings import fetch_ratings
-from web.utils.core.powerrankings import powerrankings
-from web.utils.core.upcoming import fetch_upcoming
+from config import CORE_CONFIG, get_league_config, get_season
+from utils.core.ratings import fetch_ratings
+from utils.core.powerrankings import powerrankings
+from utils.core.upcoming import fetch_upcoming
 
 # Define the blueprint for core sports.
 core_sport_blueprint = Blueprint('core_sports', __name__)

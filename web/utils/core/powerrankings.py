@@ -1,8 +1,8 @@
 from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
-from web.cache import get_cache_entry
-from web.config import get_league_config
-from web.utils.core.ratings import fetch_ratings
+from cache import get_cache_entry
+from config import get_league_config
+from utils.core.ratings import fetch_ratings
 
 
 def powerrankings(sport, days_back, league=None):
