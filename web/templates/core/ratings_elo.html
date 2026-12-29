@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/' ~ css_file ~ '.css') }}">
+
+    <title>QuantusSports</title>
+
+</head>
+
+<body>
+    {% include "main/header.html" %}
+    <main>
+
+        <div id="sub-container" style="border:none;">
+            <h2 class="page-titles {{sport_name | lower}}-colour">Ratings</h2>
+        </div>
+
+
+        <div id="ratings-container" style="border:none;">
+
+            <div id="league-ratings" class="league-ratings">
+                <div class="filter-controls">
+                    <select class="filter-select filter-select-{{sport_key}}" id="league-select" aria-label="League">
+                        {% for l_key, l_cfg in leagues %}
+                            <option value="{{l_key}}" {% if l_key == league %}selected{% endif %}>{{l_cfg.display_name}}</option>
+                        {% endfor %}
+                    </select>
+                    {% if seasons %}
+                    <select class="filter-select filter-select-{{sport_key}}" id="season-select" aria-label="Season">
+                        {% for s in seasons %}
+                            <option value="{{s}}" {% if s == season %}selected{% endif %}>{{s}}</option>
+                        {% endfor %}
+                    </select>
+                    {% endif %}
+                </div>
+
+                <div id="division-select">
+                    {% for i in range(divisions|length) %}
+                        <a id="{{divisions[i]}}" class="division-option" onclick='updateRatingsTable({{divisions[i]|tojson}}, {{sport_key|tojson}}, {{league|tojson}}, {{season|tojson}}); return false'>{{division_titles[i]}}</a>
+                    {% endfor %}
+
+                </div>
+                
+                <table id="data-table">
+                    <thead>
+                        <tr id="table-head">
+                            <td>#</td>
+                            <td>Team</td>
+                            <td style="text-align: center;">Rating</td>
+                            <td style="text-align: center;">Games Played</td>
+                            <td style="text-align: center;">PCT</td>
+
+                        </tr>
+                    </thead>
+                    <tbody id="table-body">
+                    </tbody>
+                </table>
+                
+            </div>
+        </div>
+
+
+
+
+
+        <h3 style="text-align: center; color:white;"><a id="githubLink" 
+                href="https://github.com/jmi06">Made by jmi06</a></h3>
+
+
+    </main>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+    <script>
+        const currentSport = {{sport_key|tojson}};
+        const currentLeague = {{league|tojson}};
+        const currentSeason = {{season|tojson}};
+        document.getElementById('all').classList.add(`selected-division-${currentSport}`);
+        updateRatingsTable("all", currentSport, currentLeague, currentSeason);
+
+        const leagueSelect = document.getElementById("league-select");
+        if (leagueSelect) {
+            leagueSelect.addEventListener("change", (e) => {
+                window.location.href = `/${currentSport}/ratings?league=${encodeURIComponent(e.target.value)}`;
+            });
+        }
+
+        const seasonSelect = document.getElementById("season-select");
+        if (seasonSelect) {
+            seasonSelect.addEventListener("change", (e) => {
+                window.location.href = `/${currentSport}/ratings?league=${encodeURIComponent(currentLeague)}&season=${encodeURIComponent(e.target.value)}`;
+            });
+        }
+    </script>
+    <script>
+        const logo = document.getElementsByClassName("logo")[1]
+        logo.classList.add("{{sport_name|lower}}-colour")
+    </script>
+
+</body>
+
+</html>

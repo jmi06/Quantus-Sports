@@ -1,0 +1,48 @@
+{
+
+    "NBAbasketball": {
+        "sport": "basketball",
+        "league": "nba",
+        "k_mult": 22,
+        "c_value": 940,
+        "color": "rgb(255, 178, 143)",
+        "season_start": "2026-10-20",
+        "groups": [
+            ["Eastern", {"division": "Eastern"}],
+            ["Western", {"division": "Western"}]
+        ]
+    },
+    "NHLhockey": {
+        "sport": "hockey",
+        "league": "nhl",
+        "k_mult": 14,
+        "c_value": 950,
+        "color": "rgb(189, 143, 255)",
+        "season_start": "2026-09-29",
+        "groups": [
+            ["Eastern", {"division": "Eastern"}],
+            ["Western", {"division": "Western"}],
+            ["Western Central", {"division": "Western", "sub-division": "Central"}],
+            ["Western Pacific", {"division": "Western", "sub-division": "Pacific"}],
+            ["Eastern Atlantic", {"division": "Eastern", "sub-division": "Atlantic"}],
+            ["Eastern Metropolitan", {"division": "Eastern", "sub-division": "Metropolitan"}]
+        ]
+    },
+    "MLBbaseball": {
+        "sport": "baseball",
+        "league": "mlb",
+        "k_mult": 4,
+        "c_value": 525,
+        "color": "#a7e7b1",
+        "groups": [
+            ["AL", {"division": "AL"}],
+            ["NL", {"division": "NL"}],
+            ["NL East", {"sub-division": "NL East"}],
+            ["NL West", {"sub-division": "NL West"}],
+            ["NL Central", {"sub-division": "NL Central"}],
+            ["AL East", {"sub-division": "AL East"}],
+            ["AL West", {"sub-division": "AL West"}],
+            ["AL Central", {"sub-division": "AL Central"}]
+        ]
+    }
+}

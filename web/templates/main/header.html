@@ -1,0 +1,100 @@
+<nav id="navbar">
+  <div class="logo"><a class="logo" href="/">QuantusSports</a></div>
+  <button type="button" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  <div class="nav-links">
+
+    <div class="dropdown">
+      <div class="dropdown-toggle">
+        Sports <span class="dropdown-arrow" aria-hidden="true">▾</span>
+      </div>
+      <div class="dropdown-menu">
+        <div class="submenu">
+          <span class="submenu-toggle">
+            Basketball <span class="submenu-arrow" aria-hidden="true">▸</span>
+          </span>
+          <div class="submenu-links">
+            <a href="">Ratings</a>
+          </div>
+        </div>
+        <div class="submenu">
+          <span class="submenu-toggle">
+            Baseball <span class="submenu-arrow" aria-hidden="true">▸</span>
+          </span>
+          <div class="submenu-links">
+            <a href="">Ratings</a>
+            <a href="">Players</a>
+          </div>
+        </div>
+        <div class="submenu">
+          <span class="submenu-toggle">
+            Hockey <span class="submenu-arrow" aria-hidden="true">▸</span>
+          </span>
+          <div class="submenu-links">
+            <a href="">Ratings</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<script>
+  (function () {
+    const navbar = document.getElementById("navbar");
+    if (!navbar || navbar.dataset.mobileInit) return;
+    navbar.dataset.mobileInit = "true";
+
+    const navToggle = navbar.querySelector(".nav-toggle");
+    const navLinks = navbar.querySelector(".nav-links");
+    const dropdown = navbar.querySelector(".dropdown");
+    const dropdownToggle = navbar.querySelector(".dropdown-toggle");
+    const submenus = Array.from(navbar.querySelectorAll(".submenu"));
+
+    const isMobile = () => window.matchMedia("(max-width: 768px)").matches;
+
+    function closeMenu() {
+      navLinks.classList.remove("open");
+      navToggle.setAttribute("aria-expanded", "false");
+      if (dropdown) dropdown.classList.remove("open");
+      submenus.forEach((sm) => sm.classList.remove("open"));
+    }
+
+    navToggle.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const open = navLinks.classList.toggle("open");
+      navToggle.setAttribute("aria-expanded", String(open));
+      if (!open) {
+        if (dropdown) dropdown.classList.remove("open");
+        submenus.forEach((sm) => sm.classList.remove("open"));
+      }
+    });
+
+    if (dropdownToggle && dropdown) {
+      dropdownToggle.addEventListener("click", (e) => {
+        if (!isMobile()) return;
+        e.stopPropagation();
+        dropdown.classList.toggle("open");
+      });
+    }
+
+    submenus.forEach((sm) => {
+      const toggle = sm.querySelector(".submenu-toggle");
+      if (!toggle) return;
+      toggle.addEventListener("click", (e) => {
+        if (!isMobile()) return;
+        e.stopPropagation();
+        const willOpen = !sm.classList.contains("open");
+        submenus.forEach((other) => other.classList.remove("open"));
+        sm.classList.toggle("open", willOpen);
+      });
+    });
+
+    document.addEventListener("click", (e) => {
+      if (!navbar.contains(e.target)) closeMenu();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeMenu();
+    });
+  })();
+</script>

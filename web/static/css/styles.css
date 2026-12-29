@@ -1,0 +1,1117 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Science+Gothic:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Tourney:ital,wght@0,100..900;1,100..900&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');@media (max-width: 768px) {
+
+    #formulas {
+        overflow-x: scroll;
+    }
+}
+
+
+
+
+h1,
+h2,
+h3,
+h4,
+div,
+td,
+th,
+tr {
+    font-family: "Inter", sans-serif;
+}
+
+#directory{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content: space-around;
+}
+
+.section{
+    margin:10px;
+}
+
+.directory > li > a{
+    color:white;
+    font-weight: 400;
+}
+
+#sport-selector {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    max-width: 90%;
+    margin: auto;
+    margin-top: 5%;
+    margin-bottom: 10px;
+    align-items: center;
+}
+
+#sport-selector>div {
+    flex: 0 1 80px;
+}
+
+#sport-selector img {
+    width: 100%;
+    height: auto;
+    display: block
+}
+
+
+.home-subtitle {
+    color: white;
+    margin: 2%;
+    text-align: center
+}
+p{
+    color:#cbd8ec;
+    padding: 10px;
+    font-size: 1.1rem;
+    font-family: Inter, sans-serif;
+    font-weight: 400;
+    text-align: left;
+    margin:2%;
+}
+.home-title {
+    color: #8ea2fd;
+    font-family: Tourney, sans-serif;
+    margin: 2%;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    text-align: center;
+    font-size: 50px;
+}
+
+.about-subtitle {
+    color: #8ea2fd;
+    font-family: Roboto Mono, sans-serif;
+    margin: 2%;
+    text-align: left;
+    font-size: 30px;
+}
+
+#sub-container {
+    margin-bottom: 5%;
+    border: #242932 solid 2px;
+    max-width: 60%;
+    margin: auto;
+    margin-top: 1%;
+    margin-bottom: 3%;
+}
+#ratings-container {
+    margin-bottom: 5%;
+    margin: auto;
+    margin-top: 1%;
+    margin-bottom: 3%;
+}
+
+#rank-table {
+    margin-bottom: 5%;
+}
+
+
+#categories {
+    margin:auto;
+    justify-content: space-around;
+    display:flex;
+    width: 75%;
+    background-color:#8ea2fd;
+
+}
+
+#categories > div{
+    padding: 2%;
+    text-align:center;
+}
+
+#categories > div > a{
+    color:#232931;
+    font-weight: 700;
+    text-align:center;
+}
+
+#ticker {
+    max-width: 75%;
+    margin: auto;
+}
+
+#top-ratings {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+#top-ratings>div {
+    margin: 10px;
+}
+
+#top-ratings-mlb {
+    color: white;
+    border: #a7e7b1 4px solid;
+
+}
+
+#top-ratings-nba {
+    color: white;
+    border:rgb(255, 178, 143) 4px solid;
+}
+
+#top-ratings-nhl {
+    color: white;
+    border: rgb(189, 143, 255) 4px solid;
+}
+
+#top-ratings-nhl h3 {
+    padding: 0px 10px 0px 10px;
+}
+
+#top-ratings-mlb h3 {
+    padding: 0px 10px 0px 10px;
+}
+
+#top-ratings-nba h3 {
+    padding: 0px 10px 0px 10px;
+}
+
+
+#top-ratings-mlb h2 {
+    margin-top: 0;
+    padding: 5px;
+    text-align: center;
+    color: black;
+    /* background-color: #75F7CC; */
+    /* background-color: #4ECCA3; */
+    background-color: #a7e7b1;
+}
+
+#top-ratings-nba h2 {
+    margin-top: 0;
+    padding: 5px;
+    text-align: center;
+    color: black;
+    background-color: rgb(255, 178, 143);
+}
+
+#top-ratings-nhl h2 {
+    padding: 5px;
+    margin-top: 0;
+    text-align: center;
+    color: black;
+    background-color: rgb(189, 143, 255);
+}
+
+.top-ratings-class {
+    /* max-width: 30%; */
+    font-size: 80%;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    background: #171b20;
+}
+
+h3 {
+    font-weight: 400
+}
+
+h2 {
+    font-weight: 500;
+}
+
+.link{
+    color:white;
+}
+.link:visited{
+    color:white;
+}
+
+#graph-container {
+    width: 75%;
+    height: 600px; 
+    margin: auto;
+    background-color: white;
+    /* background-color: #121212;  */
+    /* border: 1px solid #333; */
+}
+
+
+
+#navbar {
+    position: relative;
+    display: flex;
+    width: 60%;
+    margin:auto;
+    margin-top:10px;
+    border-radius: 20px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #242932;
+    padding: 0rem 2rem;
+    box-sizing: border-box;
+    z-index: 1000;
+}
+
+.nav-toggle{
+    display: none;
+    background: none;
+    border:none;
+    color: #F1EFEC;
+    font-size: 1.25rem;
+    line-height: 1;
+    padding: 6px 10px;
+    cursor: pointer;
+}
+
+.nav-toggle:hover,
+.nav-toggle[aria-expanded="true"]{
+    color: #8ea2fd;
+    border-color: #8ea2fd;
+}
+
+.dropdown{
+    position: relative;
+}
+
+.dropdown-toggle{
+    color: #F1EFEC;
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    padding: 8px 14px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+}
+
+.dropdown-arrow{
+    font-size: 0.85rem;
+    transition: transform 0s ease;
+}
+
+
+.dropdown:hover .dropdown-arrow,
+.dropdown:focus-within .dropdown-arrow{
+    transform: rotate(180deg);
+}
+
+.dropdown-menu{
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    min-width: 160px;
+    margin-top: 6px;
+    background-color: #242932;
+    border: 1px solid #596270;
+    padding: 6px 0;
+    flex-direction: column;
+    z-index: 1000;
+}
+
+/* Invisible hover bridge so moving from button to menu doesn't close it */
+.dropdown-menu::before{
+    content: "";
+    position: absolute;
+    top: -8px;
+    left: 0;
+    right: 0;
+    height: 8px;
+}
+
+.dropdown:hover .dropdown-menu,
+.dropdown:focus-within .dropdown-menu{
+    display: flex;
+}
+
+.submenu{
+    position: relative;
+}
+
+.submenu-toggle{
+    color: #F1EFEC;
+    font-family: "Inter", sans-serif;
+    font-size: 0.95rem;
+    padding: 9px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.submenu-arrow{
+    color: #a4a3a3;
+    font-size: 0.8rem;
+}
+
+.submenu:hover > .submenu-toggle,
+.submenu:focus-within > .submenu-toggle{
+    background-color: rgba(255, 255, 255, 0.08);
+    color: #8ea2fd;
+}
+
+.submenu:hover > .submenu-toggle .submenu-arrow,
+.submenu:focus-within > .submenu-toggle .submenu-arrow{
+    color: #8ea2fd;
+}
+
+.submenu-links{
+    display: none;
+    position: absolute;
+    top: -6px;
+    left: 100%;
+    min-width: 140px;
+    margin-left: 4px;
+    background-color: #242932;
+    border: 1px solid #596270;
+    border-radius: 12px;
+    padding: 6px 0;
+    flex-direction: column;
+    z-index: 1001;
+}
+
+/* Invisible hover bridge so moving from sport to submenu doesn't close it */
+.submenu-links::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -6px;
+    width: 6px;
+    height: 100%;
+}
+
+.submenu:hover > .submenu-links,
+.submenu:focus-within > .submenu-links{
+    display: flex;
+}
+
+.submenu-links a{
+    margin-left: 0;
+    padding: 8px 16px;
+    display: block;
+    white-space: nowrap;
+    color: #F1EFEC;
+    text-decoration: none;
+    font-size: 0.95rem;
+}
+
+.submenu-links a:hover{
+    color: #8ea2fd;
+}
+
+#navbar > div{
+    display:flex;
+}
+
+.nav-links:first-of-type {
+    justify-content: flex-start;
+    gap: 20px;
+}
+
+/* Center the logo container */
+#navbar div:nth-child(2) {
+    justify-content: center;
+}
+
+/* Align the right links to the end */
+.nav-links:last-of-type {
+    justify-content: flex-end;
+    align-items: center;
+    gap: 20px;
+}
+
+.nav-links a.nav-link {
+    margin-left: 0;
+    color: #F1EFEC;
+    text-decoration: none;
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    padding: 8px 4px;
+}
+
+.nav-links a.nav-link:hover {
+    color: #8ea2fd;
+}
+
+.gametime{
+    color:#cbd8ec;
+    text-align: center;
+    margin:0;
+    font-weight: 300;
+}
+#prediction-container{
+    margin:auto;
+    width: 60%;
+    /* border: #a4a3a3 solid 2px; */
+    padding:10px;
+}
+#prediction-container > h3{
+    margin:0;
+    color: #cbd8ec;
+    margin-bottom: 15px;
+    font-weight: 300
+}
+
+#accuracy{
+    text-align: center;
+    margin: 20px 0 40px;
+    font-family: "Roboto Mono", monospace;
+}
+
+.accuracy-label{
+    color: #a4a3a3;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+}
+
+.accuracy-value{
+    font-size: 2.2rem;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.accuracy-record{
+    color: #a4a3a3;
+    font-size: 0.9rem;
+    margin-top: 2px;
+}
+
+#disclaimer{
+    text-align: center; 
+    font-weight: 300; 
+    width: 75%; 
+    margin:auto;
+
+}
+
+.game{
+    text-align:center;
+    margin-top: 2px;
+    margin-bottom: 35px;
+}
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+    color: #8ea2fd;
+    padding: 8px;
+    font-family: "Tourney", sans-serif;
+}
+
+.nav-links a {
+    color: #F1EFEC;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 1rem;
+}
+
+.nav-links a:visited {
+    color: #F1EFEC;
+
+}
+
+.nav-links{
+    margin-right: 35px;
+}
+
+
+.nav-links a:hover {
+    color: #aaa;
+}
+
+
+#githubLink a {
+    color: #c5a7e7;
+    text-decoration: none;
+}
+
+
+.mathEquations {
+    margin: 5%;
+}
+
+.mathEquations {
+    color: white;
+    font-size: 1.4rem;
+
+}
+
+#githubLink a:visited {
+    color: #c5a7e7;
+    text-decoration: none;
+}
+
+
+/* 
+a:visited {
+    /* color: #c5a7e7; */
+    /* text-decoration: none; */
+/* } */
+
+/* a { */
+    /* color: #c5a7e7; */
+    /* text-decoration: none; */
+
+/* } */ 
+
+#series {
+
+    margin: auto;
+    margin-top: 1%;
+    display: flex;
+
+    overflow-x: scroll;
+    max-width: 90%;
+    border-bottom: 2px solid #393E46;
+    justify-content: center;
+
+}
+
+#series a {
+    color: #F1EFEC;
+    font-size: 0.7em;
+    cursor: pointer;
+
+
+
+}
+
+.sport-option{
+    width: 5vw;
+    max-width: 80px;
+    min-width: 30px;
+}
+
+.directory{
+    color:white;
+    margin-left: 2%;
+    font-size: 1.2rem
+}
+
+h3 >a {
+    color:#8ea2fd;
+}
+
+li >a {
+    color:#8ea2fd;
+}
+
+p >a {
+    color:#8ea2fd;
+}
+
+ul.directory ul.directory {
+    list-style-type: none;
+}
+ul.directory ul.directory li::before{
+    content: "↳ ";
+    /* display:inline-block; */
+}
+
+.ratings-page-container>h3{
+    color:white;
+    padding:1%;
+    margin:0;
+    margin-left: 30px;
+}
+
+thead{
+    background-color: #242932;
+}
+
+#data-table {
+    border: #242932 solid 2px;
+    border-radius: 6px;
+    margin: auto;
+    width: 60%;
+}
+
+.click-pointer{
+    cursor: pointer;
+}
+
+#data-table td{
+    font-family: "Roboto Mono", monospace;
+    font-weight: 500;
+
+}
+
+#data-table th {
+    text-align: center;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    text-align: left;
+    background-color: #242932;
+    color: #F1EFEC;
+
+}
+
+.page-titles{
+    font-family: Tourney, sans-serif;
+    text-align: center;
+    font-size: 1.9rem;
+}
+
+
+.basketball-colour{
+    color: rgb(255, 178, 143);
+}
+
+.hockey-colour{
+    color: rgb(189, 143, 255);
+}
+
+.baseball-colour{
+    color: #a7e7b1;
+}
+
+#division-select a.selected-division-basketball{
+    border: rgb(255, 178, 143) solid 2px;
+    color: rgb(255, 178, 143);
+}
+
+#division-select a.selected-division-hockey{
+    border: rgb(189, 143, 255) solid 2px;
+    color: rgb(189, 143, 255);
+}
+
+#division-select a.selected-division-baseball{
+    border: #a7e7b1 solid 2px;
+    color: #a7e7b1;
+}
+
+
+/* #data-table tr:nth-child(even) {
+    background-color: #111010;
+} */
+
+#data-table tr:nth-child(even) {
+  background: #1d2027;
+}
+
+#data-table th,
+tr,
+td,
+table,
+tbody {
+    border-collapse: collapse;
+    padding: 5px;
+    color:#F8F8FF;
+    /* color: #cbd8ec; */
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+#data-table tr:hover {
+    background-color: #252932;
+}
+
+#data-table thead th {
+    cursor: pointer;
+}
+
+.red {
+    color: #FF6B6B;
+}
+
+.green {
+    color: #4ECCA3;
+}
+
+#race-title {
+    color: #F1EFEC;
+    text-align: center;
+}
+
+math {
+    margin: auto;
+}
+
+
+
+#options ul li {
+    list-style-type: none;
+    /* display:inline-block; */
+    margin: 1%;
+    padding: 10px;
+    color: #F1EFEC;
+
+    border: 2px #393E46 solid;
+
+
+}
+
+#options ul {
+    display: flex;
+    justify-content: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    padding-left: 0px;
+}
+
+
+.filter-controls {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.filter-select {
+    background-color: #303741;
+    color: #F1EFEC;
+    border: 2px solid #a4a3a3;
+    padding: 8px 14px;
+    font-family: "Roboto Mono", monospace;
+    font-size: 0.95rem;
+    cursor: pointer;
+}
+
+.filter-select-basketball:hover,
+.filter-select-basketball:focus {
+    border-color: rgb(255, 178, 143);
+    outline: none;
+}
+
+.filter-select-hockey:hover,
+.filter-select-hockey:focus {
+    border-color: rgb(189, 143, 255);
+    outline: none;
+}
+
+.filter-select-baseball:hover,
+.filter-select-baseball:focus {
+    border-color: #a7e7b1;
+    outline: none;
+}
+
+#division-select {
+    display: flex;
+    margin: auto;
+    margin-top: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+    width:60%;
+}
+
+#division-select a {
+    margin: 0px 25px 25px 25px;
+    padding: 10px;
+    border: #a4a3a3 2px solid;
+    
+}
+
+.division-option {
+    color: #F1EFEC;
+    text-decoration: none;
+}
+
+.division-option:visited {
+    color: #F1EFEC;
+}
+
+
+#predictions {
+    margin: 5%;
+}
+
+#predictions h4 {
+    padding: 0;
+    margin: 0;
+    color: #F1EFEC;
+    font-weight: lighter;
+}
+
+#predictions h3 {
+    padding: 0;
+    margin: 0;
+    margin-bottom: 15px;
+    color: #cbd8ec;
+}
+
+#hometeam {
+    text-decoration: wavy;
+}
+.home-link-nav{
+    display:none;
+}
+
+.sport-cards{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 10px 20px 30px;
+}
+
+.sport-card{
+    flex: 1 1 160px;
+    max-width: 210px;
+    color: white;
+    border: 4px solid #8ea2fd;
+}
+
+.sport-card h2{
+    margin: 0;
+    padding: 6px 10px;
+    text-align: center;
+    color: black;
+    background-color: #8ea2fd;
+    font-weight: 600;
+}
+
+.sport-card-nba{
+    border-color: rgb(255, 178, 143);
+}
+
+.sport-card-nba h2{
+    background-color: rgb(255, 178, 143);
+}
+
+.sport-card-nhl{
+    border-color: rgb(189, 143, 255);
+}
+
+.sport-card-nhl h2{
+    background-color: rgb(189, 143, 255);
+}
+
+.sport-card-mlb{
+    border-color: #a7e7b1;
+}
+
+.sport-card-mlb h2{
+    background-color: #a7e7b1;
+}
+
+.sport-card-links{
+    display: flex;
+    flex-direction: column;
+    padding: 6px 0;
+}
+
+.sport-card-links a{
+    color: #F1EFEC;
+    text-decoration: none;
+    text-align: center;
+    padding: 8px 10px;
+    font-family: "Roboto Mono", monospace;
+}
+
+.sport-card-links a:hover{
+    background-color: #1C1F24;
+    text-decoration: underline;
+}
+
+#sub-container.recent-articles-section{
+    border: none;
+    padding: 4px 0 12px;
+}
+
+.articles-heading{
+    color: #F1EFEC;
+    font-family: "Ubuntu", sans-serif;
+    font-size: 1.15rem;
+    font-weight: 500;
+    margin: 0 0 10px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #303741;
+}
+
+.articles-list{
+    margin: 0;
+    padding-left: 20px;
+    color: #a4a3a3;
+    font-family: "Roboto Mono", monospace;
+    font-size: 0.9rem;
+}
+
+.articles-list li{
+    margin-bottom: 8px;
+}
+
+.articles-list li:last-child{
+    margin-bottom: 0;
+}
+
+.articles-list li a{
+    color: #8ea2fd;
+}
+
+.home-footer{
+    max-width: 60%;
+    margin: 10px auto 30px;
+    text-align: center;
+    color: white;
+}
+
+.social-links{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 18px;
+    margin-bottom: 10px;
+    font-family: "Roboto Mono", monospace;
+}
+
+.social-links a{
+    text-decoration: none;
+}
+
+.social-links a:hover{
+    text-decoration: underline;
+}
+
+.social-nba{
+    color: rgb(255, 178, 143);
+}
+
+.social-nhl{
+    color: rgb(189, 143, 255);
+}
+
+.social-mlb{
+    color: #a7e7b1;
+}
+
+.home-footer h3{
+    margin: 6px 0 0;
+}
+
+.home-footer h3 a{
+    color: #8ea2fd;
+}
+
+@media (max-width: 768px) {
+    #navbar {
+        width: 90%;
+        padding: 0.4rem 1rem;
+    }
+
+    #sub-container{
+        margin-top: 20px;
+        max-width:80%;
+    }
+
+    .nav-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    #navbar .nav-links {
+        display: none;
+        position: absolute;
+        top: calc(100% + 6px);
+        left: 0;
+        right: 0;
+        margin-right: 0;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 6px;
+        background-color: #242932;
+        border: 1px solid #596270;
+        padding: 10px;
+    }
+
+    #navbar .nav-links.open {
+        display: flex;
+    }
+
+    .dropdown-toggle {
+        width: 100%;
+        justify-content: space-between;
+        box-sizing: border-box;
+    }
+
+    /* Disable hover flyouts on mobile; use click accordion instead */
+    .dropdown:hover .dropdown-menu,
+    .dropdown:focus-within .dropdown-menu {
+        display: none;
+    }
+
+    .dropdown.open .dropdown-menu,
+    .dropdown.open:hover .dropdown-menu {
+        display: flex;
+        position: static;
+        margin-top: 6px;
+        background-color: #262c35;
+    }
+
+    .dropdown.open .dropdown-arrow {
+        transform: rotate(180deg);
+    }
+
+    .dropdown-menu::before,
+    .submenu-links::before {
+        display: none;
+    }
+
+    .submenu:hover > .submenu-links,
+    .submenu:focus-within > .submenu-links {
+        display: none;
+    }
+
+    .submenu.open > .submenu-links,
+    .submenu.open:hover > .submenu-links {
+        display: flex;
+        position: static;
+        margin-left: 0;
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+        background-color: rgba(0, 0, 0, 0.2);
+    }
+
+    .submenu.open > .submenu-toggle .submenu-arrow {
+        transform: rotate(90deg);
+        display: inline-block;
+    }
+
+    .nav-links a.nav-link {
+        padding: 10px 14px;
+    }
+}
+
+@media(max-width: 480px ){
+    .home-title{
+        font-size:30px;
+        margin-bottom: 15px;
+    }
+    #categories{
+        margin-top:15px;
+        flex-direction:column;
+        margin-bottom:15px;
+    }
+
+    #sport-selector > div{
+        flex: 0 1 50px;
+        margin-bottom: 15px;
+    }
+    /* #top-ratings{
+        display:none;
+    } */
+    #sub-container{
+        margin-top:30px;
+    }
+    .logo{
+        margin:0;
+        padding:0;
+
+    }
+    .about-link-nav{
+        display:none;
+    }
+
+}

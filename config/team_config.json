@@ -1,0 +1,131 @@
+{
+  "NHLhockey": {
+    "Boston Bruins": { "division": "Eastern", "sub-division": "Atlantic" },
+    "Buffalo Sabres": { "division": "Eastern", "sub-division": "Atlantic" },
+    "Detroit Red Wings": { "division": "Eastern", "sub-division": "Atlantic" },
+    "Florida Panthers": { "division": "Eastern", "sub-division": "Atlantic" },
+    "Montreal Canadiens": { "division": "Eastern", "sub-division": "Atlantic" },
+    "Ottawa Senators": { "division": "Eastern", "sub-division": "Atlantic" },
+    "Tampa Bay Lightning": {
+      "division": "Eastern",
+      "sub-division": "Atlantic"
+    },
+    "Toronto Maple Leafs": {
+      "division": "Eastern",
+      "sub-division": "Atlantic"
+    },
+    "Carolina Hurricanes": {
+      "division": "Eastern",
+      "sub-division": "Metropolitan"
+    },
+    "Columbus Blue Jackets": {
+      "division": "Eastern",
+      "sub-division": "Metropolitan"
+    },
+    "New Jersey Devils": {
+      "division": "Eastern",
+      "sub-division": "Metropolitan"
+    },
+    "New York Islanders": {
+      "division": "Eastern",
+      "sub-division": "Metropolitan"
+    },
+    "New York Rangers": {
+      "division": "Eastern",
+      "sub-division": "Metropolitan"
+    },
+    "Philadelphia Flyers": {
+      "division": "Eastern",
+      "sub-division": "Metropolitan"
+    },
+    "Pittsburgh Penguins": {
+      "division": "Eastern",
+      "sub-division": "Metropolitan"
+    },
+    "Washington Capitals": {
+      "division": "Eastern",
+      "sub-division": "Metropolitan"
+    },
+    "Utah Hockey Club": { "division": "Western", "sub-division": "Central" },
+    "Utah Mammoth": { "division": "Western", "sub-division": "Central" },
+    "Chicago Blackhawks": { "division": "Western", "sub-division": "Central" },
+    "Colorado Avalanche": { "division": "Western", "sub-division": "Central" },
+    "Dallas Stars": { "division": "Western", "sub-division": "Central" },
+    "Minnesota Wild": { "division": "Western", "sub-division": "Central" },
+    "Nashville Predators": { "division": "Western", "sub-division": "Central" },
+    "St. Louis Blues": { "division": "Western", "sub-division": "Central" },
+    "Winnipeg Jets": { "division": "Western", "sub-division": "Central" },
+    "Anaheim Ducks": { "division": "Western", "sub-division": "Pacific" },
+    "Calgary Flames": { "division": "Western", "sub-division": "Pacific" },
+    "Edmonton Oilers": { "division": "Western", "sub-division": "Pacific" },
+    "Los Angeles Kings": { "division": "Western", "sub-division": "Pacific" },
+    "San Jose Sharks": { "division": "Western", "sub-division": "Pacific" },
+    "Seattle Kraken": { "division": "Western", "sub-division": "Pacific" },
+    "Vancouver Canucks": { "division": "Western", "sub-division": "Pacific" },
+    "Vegas Golden Knights": { "division": "Western", "sub-division": "Pacific" }
+  },
+  "NBAbasketball": {
+    "Atlanta Hawks": { "division": "Eastern", "sub-division": "None" },
+    "Boston Celtics": { "division": "Eastern", "sub-division": "None" },
+    "Brooklyn Nets": { "division": "Eastern", "sub-division": "None" },
+    "Charlotte Hornets": { "division": "Eastern", "sub-division": "None" },
+    "Chicago Bulls": { "division": "Eastern", "sub-division": "None" },
+    "Cleveland Cavaliers": { "division": "Eastern", "sub-division": "None" },
+    "Detroit Pistons": { "division": "Eastern", "sub-division": "None" },
+    "Indiana Pacers": { "division": "Eastern", "sub-division": "None" },
+    "Miami Heat": { "division": "Eastern", "sub-division": "None" },
+    "Milwaukee Bucks": { "division": "Eastern", "sub-division": "None" },
+    "New York Knicks": { "division": "Eastern", "sub-division": "None" },
+    "Orlando Magic": { "division": "Eastern", "sub-division": "None" },
+    "Philadelphia 76ers": { "division": "Eastern", "sub-division": "None" },
+    "Toronto Raptors": { "division": "Eastern", "sub-division": "None" },
+    "Washington Wizards": { "division": "Eastern", "sub-division": "None" },
+    "Dallas Mavericks": { "division": "Western", "sub-division": "None" },
+    "Denver Nuggets": { "division": "Western", "sub-division": "None" },
+    "Golden State Warriors": { "division": "Western", "sub-division": "None" },
+    "Houston Rockets": { "division": "Western", "sub-division": "None" },
+    "LA Clippers": { "division": "Western", "sub-division": "None" },
+    "Los Angeles Lakers": { "division": "Western", "sub-division": "None" },
+    "Memphis Grizzlies": { "division": "Western", "sub-division": "None" },
+    "Minnesota Timberwolves": { "division": "Western", "sub-division": "None" },
+    "New Orleans Pelicans": { "division": "Western", "sub-division": "None" },
+    "Oklahoma City Thunder": { "division": "Western", "sub-division": "None" },
+    "Phoenix Suns": { "division": "Western", "sub-division": "None" },
+    "Portland Trail Blazers": { "division": "Western", "sub-division": "None" },
+    "Sacramento Kings": { "division": "Western", "sub-division": "None" },
+    "San Antonio Spurs": { "division": "Western", "sub-division": "None" },
+    "Utah Jazz": { "division": "Western", "sub-division": "None" }
+  },
+  "MLBbaseball": {
+    "Arizona Diamondbacks": { "division": "NL", "sub-division": "NL West" },
+    "Atlanta Braves": { "division": "NL", "sub-division": "NL East" },
+    "Baltimore Orioles": { "division": "AL", "sub-division": "AL East" },
+    "Boston Red Sox": { "division": "AL", "sub-division": "AL East" },
+    "Chicago White Sox": { "division": "AL", "sub-division": "AL Central" },
+    "Chicago Cubs": { "division": "NL", "sub-division": "NL Central" },
+    "Cincinnati Reds": { "division": "NL", "sub-division": "NL Central" },
+    "Cleveland Guardians": { "division": "AL", "sub-division": "AL Central" },
+    "Colorado Rockies": { "division": "NL", "sub-division": "NL West" },
+    "Detroit Tigers": { "division": "AL", "sub-division": "AL Central" },
+    "Houston Astros": { "division": "AL", "sub-division": "AL West" },
+    "Kansas City Royals": { "division": "AL", "sub-division": "AL Central" },
+    "Los Angeles Angels": { "division": "AL", "sub-division": "AL West" },
+    "Los Angeles Dodgers": { "division": "NL", "sub-division": "NL West" },
+    "Miami Marlins": { "division": "NL", "sub-division": "NL East" },
+    "Milwaukee Brewers": { "division": "NL", "sub-division": "NL Central" },
+    "Minnesota Twins": { "division": "AL", "sub-division": "AL Central" },
+    "New York Yankees": { "division": "AL", "sub-division": "AL East" },
+    "New York Mets": { "division": "NL", "sub-division": "NL East" },
+    "Athletics": { "division": "AL", "sub-division": "AL West" },
+    "Philadelphia Phillies": { "division": "NL", "sub-division": "NL East" },
+    "Pittsburgh Pirates": { "division": "NL", "sub-division": "NL Central" },
+    "San Diego Padres": { "division": "NL", "sub-division": "NL West" },
+    "San Francisco Giants": { "division": "NL", "sub-division": "NL West" },
+    "Seattle Mariners": { "division": "AL", "sub-division": "AL West" },
+    "St. Louis Cardinals": { "division": "NL", "sub-division": "NL Central" },
+    "Tampa Bay Rays": { "division": "AL", "sub-division": "AL East" },
+    "Texas Rangers": { "division": "AL", "sub-division": "AL West" },
+    "Toronto Blue Jays": { "division": "AL", "sub-division": "AL East" },
+    "Washington Nationals": { "division": "NL", "sub-division": "NL East" }
+  }
+}

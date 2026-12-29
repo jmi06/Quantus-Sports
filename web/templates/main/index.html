@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    <script>
+        window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    </script>
+    <script defer src="/<unique-path>/script.js"></script>
+    <title>QuantusSports</title>
+</head>
+
+<body>
+    {% include "main/header.html" %}
+    <main>
+        <div id="sub-container" style="border:none">
+            <h1 class="home-title">QuantusSports</h1>
+            <div class="sport-cards">
+                <div class="sport-card sport-card-nba">
+                    <h2>Basketball</h2>
+                    <div class="sport-card-links">
+                        <a href="/basketball/ratings">Ratings</a>
+                        <a href="/basketball/powerrankings">PowerRankings</a>
+                        <a href="/basketball/predictions">Predictions</a>
+                    </div>
+                </div>
+                <div class="sport-card sport-card-nhl">
+                    <h2>Hockey</h2>
+                    <div class="sport-card-links">
+                        <a href="/hockey/ratings">Ratings</a>
+                        <a href="/hockey/powerrankings">PowerRankings</a>
+                        <a href="/hockey/predictions">Predictions</a>
+                    </div>
+                </div>
+                <div class="sport-card sport-card-mlb">
+                    <h2>Baseball</h2>
+                    <div class="sport-card-links">
+                        <a href="/baseball/ratings">Ratings</a>
+                        <a href="/baseball/powerrankings">PowerRankings</a>
+                        <a href="/baseball/predictions">Predictions</a>
+                        <!-- <a href="/baseball/players">PlayerRatings</a> -->
+                    </div>
+                </div>
+            </div>
+            <div class="social-links">
+                <a class="social-nba" href="https://bsky.app/profile/quantusbasketball.bsky.social">@QuantusBasketball</a>
+                <a class="social-nhl" href="https://bsky.app/profile/quantushockey.bsky.social">@QuantusHockey</a>
+                <a class="social-mlb" href="https://bsky.app/profile/quantusbaseball.bsky.social">@QuantusBaseball</a>
+            </div>
+        </div>
+
+        <div id="sub-container" class="recent-articles-section">
+            <h3 class="articles-heading" id="articles">Recent Articles</h3>
+            <ul class="articles-list">
+                <li>2026-08-18 - <a href="https://ibsen.dev/articles/xmargin/">xMargin: Expected Point Margin Model for Curling</a></li>
+                <li>2026-07-09 - <a href="https://ibsen.dev/articles/cor/">Combined Optimal Route: Audience friendly route optimizations for SailGP</a></li>
+            </ul>
+        </div>
+
+        <div id="sub-container" class="about-section">
+            <h2 class="about-subtitle" id="about">About</h2>
+            <p>QuantusSports is a sports analytics site tracking a number of competitive sports leagues: Ratings, PowerRankings, and Predictions.</p>
+
+            <h2 class="about-subtitle" id="ratings">Ratings</h2>
+            <p><span style="color: #8ea2fd;">QuantusRatings</span> uses a modified <a href="https://en.wikipedia.org/wiki/Elo_rating_system">Elo system</a>. Every team starts at 1000 and gains or loses points after each game based on the rating gap between both teams. Unlike standard Elo, it also factors in point differential. A blowout moves ratings more than a close game.</p>
+
+            <h2 class="about-subtitle" id="powerrankings">PowerRankings</h2>
+            <p>PowerRankings take the same QuantusRatings formula and apply it over shorter 7-, 14-, and 30-day windows to capture recent form. Because there are fewer games, swings are much greater.</p>
+
+            <h2 class="about-subtitle" id="about-predictions">Predictions</h2>
+            <p>Game predictions also the standard Elo <a href="https://en.wikipedia.org/wiki/Elo_rating_system#Mathematical_details">expected score formula</a>. Parameters are tuned over time, though high-variance sports like baseball and hockey naturally sit closer to a coin flip. These aren't meant for financial decisions.</p>
+        </div>
+        
+        
+        <div class="home-footer">
+        
+        <h3><a id="githubLink" href="https://github.com/jmi06">Made by jmi06</a></h3></div>
+    </main>
+</body>
+
+</html>

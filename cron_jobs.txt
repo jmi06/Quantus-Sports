@@ -1,0 +1,23 @@
+# Reset any leftover tmux sessions before afternoon jobs
+5 13 * * * tmux kill-server
+
+# MLBbaseball (March - September)
+30 4 * 3-9 * tmux new -d 'python3 ~/Quantus-Sports/src/scripts/generate_csv.py --sport MLBbaseball; bash'
+40 5 * 3-9 * tmux new -d 'python3 ~/Quantus-Sports/src/scripts/update_games.py --sport MLBbaseball; bash'
+0 9 * 3-9 * tmux new -d 'python3 ~/Quantus-Sports/src/scripts/posts/current_rankings.py --sport MLBbaseball; bash'
+0 10 * 3-9 * tmux new -d 'python3 ~/Quantus-Sports/src/scripts/posts/predictions.py --sport MLBbaseball; bash'
+5 14 * 3-9 * tmux new -d 'python3 ~/Quantus-Sports/src/quantus/main.py --sport MLBbaseball; bash'
+
+# NHLhockey (October - April)
+20 4 * 10-12,1-4 * tmux new -d 'python3 ~/Quantus-Sports/src/scripts/generate_csv.py --sport NHLhockey; bash'
+0 5 * 10-12,1-4 * tmux new -d 'python3 ~/Quantus-Sports/src/scripts/update_games.py --sport NHLhockey; bash'
+5 9 * 10-12,1-4 * tmux new -d 'python3 ~/Quantus-Sports/src/scripts/posts/current_rankings.py --sport NHLhockey; bash'
+5 10 * 10-12,1-4 * tmux new -d 'python3 ~/Quantus-Sports/src/scripts/posts/predictions.py --sport NHLhockey; bash'
+5 14 * 10-12,1-4 * tmux new -d 'python3 ~/Quantus-Sports/src/quantus/main.py --sport NHLhockey; bash'
+
+# NBAbasketball (October - April)
+25 4 * 10-12,1-4 * tmux new -d 'python3 ~/Quantus-Sports/src/scripts/generate_csv.py --sport NBAbasketball; bash'
+20 5 * 10-12,1-4 * tmux new -d 'python3 ~/Quantus-Sports/src/scripts/update_games.py --sport NBAbasketball; bash'
+10 9 * 10-12,1-4 * tmux new -d 'python3 ~/Quantus-Sports/src/scripts/posts/current_rankings.py --sport NBAbasketball; bash'
+10 10 * 10-12,1-4 * tmux new -d 'python3 ~/Quantus-Sports/src/scripts/posts/predictions.py --sport NBAbasketball; bash'
+5 14 * 10-12,1-4 * tmux new -d 'python3 ~/Quantus-Sports/src/quantus/main.py --sport NBAbasketball; bash'

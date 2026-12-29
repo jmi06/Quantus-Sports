@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/' ~ css_file ~ '.css') }}">
+
+    <title>QuantusSports</title>
+
+</head>
+
+<body>
+    {% include "main/header.html" %}
+    <main>
+
+        <div id="sub-container" style="border:none;">
+            <h2 class="page-titles {{sport_key}}-colour">Predictions</h2>
+            <div class="filter-controls">
+                <select class="filter-select filter-select-{{sport_key}}" id="league-select" aria-label="League">
+                    {% for l_key, l_cfg in leagues %}
+                        <option value="{{l_key}}" {% if l_key == league %}selected{% endif %}>{{l_cfg.display_name}}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <p id="disclaimer">These predictions are simply an application of the Quantus ratings formula. They are not intended to be used to make financial decisions.</p>
+            
+        
+        <div id="prediction-container">
+            <div id="accuracy">
+                <div class="accuracy-label">Prediction Accuracy</div>
+                <div class="accuracy-value {{sport_key}}-colour">{{ (accuracy_record * 100) | round(1) }}%</div>
+                <div class="accuracy-record">({{ accuracy['acc'] }})</div>
+            </div>
+            
+            {% if match_data | length > 0 %}
+                {% for game in match_data %}
+                <h4 class="gametime">{{ game[0] }}</h4>
+                <h3 class="game">
+                    <span class="hometeam">({{game[2]}}) {{game[1]}} {{game[4]}}</span><span style="color:white;"> -</span>
+                    <span class="awayteam">{{game[8]}} {{game[5]}} ({{game[6]}})</span>
+                    
+                </h3>
+                {% endfor %}
+            {% else %}
+                <p style="text-align:center">No games scheduled for the next 3 days</p>
+            {% endif %}
+        </div>
+        </div>
+
+
+
+
+
+
+        <h3 style="text-align: center; color:white;"><a id="githubLink"
+                href="https://github.com/jmi06">Made by jmi06</a></h3>
+
+
+    </main>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/predictions.js') }}"></script>
+    <script>
+        const currentSport = {{sport_key|tojson}};
+        setup(currentSport);
+        const logo = document.getElementsByClassName("logo")[1];
+        logo.classList.add(`${currentSport}-colour`);
+
+        const leagueSelect = document.getElementById("league-select");
+        if (leagueSelect) {
+            leagueSelect.addEventListener("change", (e) => {
+                window.location.href = `/${currentSport}/predictions?league=${encodeURIComponent(e.target.value)}`;
+            });
+        }
+    </script>
+
+</body>
+
+</html>
